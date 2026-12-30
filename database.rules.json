@@ -1,0 +1,5 @@
+{
+  "rules": {
+    "mk": { ".read": true, ".write": true }
+  }
+}
